@@ -20,6 +20,19 @@ Requires 64-bit Windows 10 or 11.
 - Your originals are never changed, and existing files are never overwritten.
 - Files that are already black & white are skipped automatically.
 
+## Command line (optional)
+
+The download also includes **smconvert.exe**, a command-line version for batch jobs and scripts. It makes exactly the same files. Most people can ignore it.
+
+```powershell
+.\smconvert.exe "C:\Music\Choir"            # convert every PDF in a folder
+.\smconvert.exe "C:\Music" -r -j 4 --json   # include subfolders, 4 at a time, JSON report
+.\smconvert.exe info "Song.pdf"             # pages, author/title, already B&W or not
+.\smconvert.exe --help                      # every option
+```
+
+See `Command line.txt` in the download for more.
+
 ---
 
 This is a free community resource I built for fellow collaborative pianists and forScore users. If you find it useful, [buy me a drink](https://ko-fi.com/tcupanman)!
